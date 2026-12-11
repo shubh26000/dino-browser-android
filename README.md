@@ -1,6 +1,8 @@
 # Dino Browser for Android
 
-Dino is a native Android browser built with Kotlin, Jetpack Compose, Material 3, Hilt, and Android System WebView. This standalone repository continues the [Windows Dino Browser](https://github.com/shubh26000/dino-browser) project with a mobile interface and Dino’s own artwork.
+> **Dino Browser has moved to one repository.** Current Android development, downloads, and issues are in the [shared Dino Browser repository](https://github.com/shubh26000/dino-browser). The Android source and build guide are under [`android/`](https://github.com/shubh26000/dino-browser/tree/main/android).
+
+This repository preserves Dino’s original Android preview and development history.
 
 ## Download the Android preview
 
